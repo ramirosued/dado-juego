@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+div {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+.boton {
+  padding: 15px 30px;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 10px;
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.boton:hover {
+  background: #16a34a;
+  transform: scale(1.05);
+}
+
+h2 {
+  font-size: 2rem;
+  margin-top: 10px;
+}
